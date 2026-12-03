@@ -1,1 +1,1 @@
-alert("hi from js");
+alert("hello");
