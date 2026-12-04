@@ -44,3 +44,24 @@ function randomuser(){
             console.log(err);
         })
 }
+
+function myrandomuser(){
+
+    fetch("/api/user/randomuser")
+        .then(function(res){
+            return res.json();
+        })
+        .then(function(data){
+            var userImage=document.getElementById("user-image");
+            var userName=document.getElementById("user-name");
+            var userGender=document.getElementById("user-gender")
+
+            userImage.src=data.image;
+            userName.innerHTML=data.name;
+            userGender.innerHTML=data.gender;
+        })
+
+        .catch(function(err){
+            console.log(err);
+        })
+}
