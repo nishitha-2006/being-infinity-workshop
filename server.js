@@ -66,18 +66,6 @@ app.post("/api/user", function(req,res)
     });
 })
 
-// app.delete("/api/user/:id",function(req,res){
-//     var id=Number(req.params.id);
-//     var result=findid(id);
-//     if(result===-1)
-//     {
-//         return res.status(404).json({"message":"user not found with id"+id});
-//     }
-//     return res.status(200).json({
-//         "message":"user deleted successfully",
-//     });
-// })
-
 app.listen(port, function(){
     console.log("Server is running on : http://localhost:"+port);
 })
